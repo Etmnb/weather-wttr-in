@@ -1,4 +1,4 @@
-﻿---
+---
 name: weather-wttr.in
 description: Get weather data from wttr.in free service. Triggers on: weather, forecast, temperature, rain, UV, humidity, wind. Free, no API key required. Python 3.6+, no pip packages. Works on Windows/macOS/Linux.
 ---
