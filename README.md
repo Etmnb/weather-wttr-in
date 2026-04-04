@@ -1,4 +1,4 @@
-# wttr.in
+# weather-wttr.in
 
 ![Version](https://img.shields.io/badge/version-v1.0.0-blue)
 ![License](https://img.shields.io/badge/license-MIT--0-green)
@@ -13,7 +13,7 @@ Free weather service via wttr.in. No registration, no API key.
 
 ## Install
 `ash
-clawhub install wttr-in
+clawhub install weather-wttr-in
 `
 
 ## Version
